@@ -1,3 +1,4 @@
-poem text goes here
-this is a new line of text for the poem
-This is the third line of the text for the poem
+poem text goes here.
+this is a new line of text for the poem.
+This is the third line of the text for the poem.
+This poem doesn't rhyme but provides a fourth line.
